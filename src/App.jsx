@@ -273,7 +273,7 @@ function Exemplos() {
         <div className="input-group input-group-inline">
           <label>SUA INTERNET</label>
           <div className="input-suffix">
-            <input type="number" value={velocidade} onChange={e => setVelocidade(e.target.value)} style={{width:"80px"}} />
+            <input type="number" value={velocidade} onChange={e => setVelocidade(e.target.value)} />
             <span>Mbps</span>
           </div>
         </div>
@@ -468,9 +468,22 @@ export default function App() {
           align-items: center;
           gap: 0;
         }
-        .input-suffix input { border-radius: 8px 0 0 8px; flex: 1; }
-        .input-suffix select,
+        .input-suffix input { border-radius: 8px 0 0 8px; flex: 1; min-width: 80px; }
+        .input-suffix select {
+          flex-shrink: 0;
+          width: 70px;
+          border-left: none;
+          border-radius: 0 8px 8px 0;
+          white-space: nowrap;
+          font-size: 0.85rem;
+          padding: 10px 12px;
+          background: var(--bg3);
+          border: 1px solid var(--border);
+          color: var(--muted);
+          font-family: var(--font-mono);
+        }
         .input-suffix span {
+          flex-shrink: 0;
           border-left: none;
           border-radius: 0 8px 8px 0;
           white-space: nowrap;
