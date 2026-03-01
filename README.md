@@ -95,3 +95,4 @@ Principais arquivos e pastas:
 - Internacionalização (ex.: versão em inglês).
 
 
+# quantomega
